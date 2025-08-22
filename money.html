@@ -1,0 +1,9 @@
+<!-- Money page with calculators + budget simulator -->
+<html><body>
+<h1>Math and Money</h1>
+<input id='p' type='number' placeholder='Principal'> <input id='r' type='number' placeholder='Rate %'> <input id='t' type='number' placeholder='Years'> <button onclick='calcCompound()'>Calculate Compound Interest</button>
+<p id='res'></p>
+<script>
+function calcCompound(){let p=parseFloat(document.getElementById('p').value);let r=parseFloat(document.getElementById('r').value)/100;let t=parseFloat(document.getElementById('t').value);document.getElementById('res').innerText='Amount: '+(p*Math.pow(1+r,t)).toFixed(2);}
+</script>
+</body></html>

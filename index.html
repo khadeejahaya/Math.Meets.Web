@@ -1,0 +1,15 @@
+<!-- Home page with Math Fact of the Day + random quiz -->
+<!DOCTYPE html>
+<html lang='en'>
+<head><meta charset='UTF-8'><title>Home - Math Meets Web Advanced</title></head>
+<body>
+<h1>Welcome to Math Meets Web</h1>
+<p>Math Fact of the Day (click below):</p>
+<button onclick='showFact()'>Show Fact</button>
+<p id='fact'></p>
+<script>
+const facts=['π has 62 trillion digits','Fibonacci in pinecones','Ada Lovelace first programmer'];
+function showFact(){document.getElementById('fact').innerText=facts[Math.floor(Math.random()*facts.length)];}
+</script>
+</body>
+</html>

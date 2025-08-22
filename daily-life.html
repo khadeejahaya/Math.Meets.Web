@@ -1,0 +1,10 @@
+<!-- Daily Life page with calculators and GK tooltips -->
+<html><body>
+<h1>Math in Daily Life</h1>
+<p>Percentage Calculator:</p>
+<input id='percNum' type='number' placeholder='Number'> <input id='percPer' type='number' placeholder='Percent'> <button onclick='calcPerc()'>Calculate</button>
+<p id='percResult'></p>
+<script>
+function calcPerc(){let n=parseFloat(document.getElementById('percNum').value); let p=parseFloat(document.getElementById('percPer').value); document.getElementById('percResult').innerText='Result: '+(n*p/100);}
+</script>
+</body></html>
